@@ -1,4 +1,3 @@
-
 const categoryContainer = document.getElementById("categories");
 const plantsContainer = document.getElementById("plants");
 const cartList = document.getElementById("cart-list");
@@ -84,7 +83,6 @@ function displayPlants(plants) {
     `;
     plantsContainer.appendChild(card);
   });
-
 
   document.querySelectorAll(".add-to-cart").forEach(btn =>
     btn.addEventListener("click", () => addToCart(btn.dataset.name, +btn.dataset.price))
